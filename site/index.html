@@ -1,60 +1,565 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset=utf-8>
-    <meta http-equiv=X-UA-Compatible content="IE=edge">
-    <meta name=author content="Mahesh Balakrishnan" />
-    <meta http-equiv=Content-Type content="text/html; charset=UTF-8" />
-    <meta name=theme-color content=#333399>
-    <meta name=msapplication-navbutton-color content=#333399>
-    <meta name=apple-mobile-web-app-status-bar-style content=#333399>
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
-    <meta name="description" content="Full Stack Software engineer.">
-    <meta name="keywords" content="problem solving,test driven development,c++,groovy,agile methodologies,distributed computing">
-    <meta name="author" content="Mahesh Balakrishnan">
-    <meta name="copyright" content="Mahesh Balakrishnan">
-    <meta name="HandheldFriendly" content="True">
-    <meta name="MobileOptimized" content="320">
-        <!-- <meta name="google-site-verification" content=""> -->
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:site" content="@mahesh_b_90">
-    <meta name="twitter:creator" content="@mahesh_b_90">
-    <meta name="twitter:title" content="Mahesh Balakrishnan">
-    <meta name="twitter:description" content="Full Stack Software engineer">
-    <meta name="twitter:image" content="https://maheshtech.com/photo.jpg">
-    <meta name="twitter:url" content="https://maheshtech.com/">
-    <meta property="og:locale" content="en_US">
-    <meta property="og:type" content="article">
-    <meta property="og:title" content="Mahesh Balakrishnan">
-    <meta property="og:description" content="Full stack Software engineer who loves solving problems and create intuitive solutions for customers.">
-    <meta property="og:image" content="https://maheshtech.com/photo.jpg">
-    <meta property="og:url" content="https://maheshtech.com/">
-    <title> Mahesh Balakrishnan - Fullstack Software Engineer</title>
-    <link rel="apple-touch-icon" sizes="180x180" href="/images/icons/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/images/icons/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/images/icons/favicon-16x16.png">
-    <link rel="manifest" href="/images/icons/site.webmanifest">
-    <meta name="msapplication-TileColor" content="#333399">
-    <meta name="msapplication-TileImage" content="/images/icons/apple-touch-icon-144x144.png">
-    <meta name="theme-color" content="#333399">    
-    <link rel="canonical" href="https://maheshtech.com/">
-    <link href="styles/main.css" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;800&family=Roboto&display=swap" rel="stylesheet">
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="author" content="Mahesh Balakrishnan" />
+  <meta name="theme-color" content="#050507" />
+  <meta name="description" content="Software engineer with 15+ years of experience designing and building scalable distributed software systems." />
+  <meta name="keywords" content="software engineer, distributed systems, query platforms, HubSQL, Java, Apache Doris, Kafka, C++, React, GraphQL" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mahesh Balakrishnan — Senior Software Engineer" />
+  <meta property="og:description" content="Software engineer with 15+ years of experience designing and building scalable distributed software systems." />
+  <meta property="og:image" content="https://maheshtech.com/photo.jpg" />
+  <meta property="og:url" content="https://maheshtech.com/" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Mahesh Balakrishnan — Senior Software Engineer" />
+  <meta name="twitter:description" content="Software engineer with 15+ years of experience designing and building scalable distributed software systems." />
+  <meta name="twitter:image" content="https://maheshtech.com/photo.jpg" />
+  <title>Mahesh Balakrishnan — Senior Software Engineer</title>
+  <link rel="canonical" href="https://maheshtech.com/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <link href="styles/main.css" rel="stylesheet" />
 </head>
-<body class="preload">
+<body>
+  <div id="top" class="page-shell">
+    <div class="ambient-glow" aria-hidden="true"></div>
+
     <div class="container">
-        <div class="card animated-content">
-            <div class="card-text">
-                <div class="photo-container">
-                    <img src="photo.jpg" class="card-photo" />
-                </div>
-                <div class="name-details">
-                    <span class="greeting first-name">Mahesh</span>
-                    <span class="greeting last-name">Balakrishnan</span>
-                </div>
-            </div>
+      <!-- Floating Glass Navigation -->
+      <header class="top-nav">
+        <div class="brand-slot" aria-hidden="true"></div>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#highlights" class="nav-link">Highlights</a>
+          <a href="#experience" class="nav-link">Experience</a>
+          <a href="#skills" class="nav-link">Stack</a>
+          <a href="#education" class="nav-link">Education</a>
+        </nav>
+        <div class="nav-actions">
+          <a href="https://www.linkedin.com/in/mahesh-b-a8624a117/" target="_blank" rel="noopener noreferrer" class="nav-pill nav-pill--primary">LinkedIn ↗</a>
         </div>
-   </div>
+      </header>
+
+      <main>
+        <!-- Hero -->
+        <section class="hero" aria-label="Introduction">
+          <div class="hero-identity-row">
+            <div class="photo-ring">
+              <img src="photo.jpg" alt="Mahesh Balakrishnan" class="hero-photo" />
+            </div>
+            <div class="identity-bar">
+              <div class="identity-bar-content">
+                <h1 class="hero-name">Mahesh Balakrishnan</h1>
+                <p class="hero-title">Senior Software Engineer</p>
+              </div>
+            </div>
+          </div>
+
+          <p class="hero-summary">
+            Software engineer with 15+ years of experience designing &amp; building scalable distributed software systems — currently building Unified Query Platforms and HubSQL at HubSpot.
+          </p>
+        </section>
+
+        <!-- Visual Bento Highlight Reel -->
+        <section id="highlights" class="bento-section" aria-labelledby="highlights-heading">
+          <div class="section-header">
+            <div>
+              <h2 id="highlights-heading" class="section-title">Highlights</h2>
+              <p class="section-subtitle">Selected engineering accomplishments — click any card to jump to that role</p>
+            </div>
+          </div>
+
+          <div class="bento-grid">
+            <!-- Featured Wide Card: HubSQL & Unified Query Platform -->
+            <a href="#company-hubspot" class="bento-card bento-card--hubspot bento-card--featured" onclick="openCompanySection('company-hubspot')">
+              <div class="bento-top">
+                <span class="bento-pill bento-pill--hubspot">HubSpot · Query Platforms</span>
+                <span class="bento-era">2025 — Present</span>
+              </div>
+
+              <div>
+                <h3 class="bento-title">HubSQL &amp; Unified Query Platform</h3>
+                <p class="bento-desc">
+                  Led the launch of HubSQL and now building unified, scalable portal data access powering AI, analytics, and functional workloads.
+                </p>
+              </div>
+
+              <div class="bento-pipeline" aria-hidden="true">
+                <pre class="bento-sql-block"><code><span class="sql-kw">SELECT</span> dealstage, <span class="sql-fn">COUNT</span>(*), <span class="sql-fn">SUM</span>(amount)
+<span class="sql-kw">FROM</span> <span class="sql-tbl">OBJECT.DEAL</span>
+<span class="sql-kw">GROUP BY</span> dealstage</code></pre>
+                <div class="bento-pipeline-flow">
+                  <span class="bento-node bento-node--hubsql">HubSQL</span>
+                  <span class="bento-arrow">→</span>
+                  <span class="bento-node bento-node--doris">Apache Doris · AI</span>
+                </div>
+              </div>
+
+              <span class="bento-footer-link">View HubSpot roles ↓</span>
+            </a>
+
+            <!-- Right Column: 2 Stacked Visual Accomplishment Cards -->
+            <div class="bento-stack">
+              <!-- Wayfair 120k+ Chats Card -->
+              <a href="#company-wayfair" class="bento-card bento-card--wayfair" onclick="openCompanySection('company-wayfair')">
+                <div class="bento-visual-row">
+                  <div>
+                    <span class="bento-kicker bento-kicker--wayfair">Wayfair · Virtual Assistant</span>
+                    <div class="bento-metric">120k+ <span class="bento-metric-unit">chats / day</span></div>
+                  </div>
+                  <svg class="bento-visual-svg" width="78" height="36" viewBox="0 0 78 36" fill="none" aria-hidden="true">
+                    <defs>
+                      <linearGradient id="wfSparkGrad" x1="0" y1="0" x2="78" y2="0" gradientUnits="userSpaceOnUse">
+                        <stop stop-color="#a855f7" />
+                        <stop offset="1" stop-color="#23d5ab" />
+                      </linearGradient>
+                    </defs>
+                    <path d="M2 31 C16 30, 22 25, 34 21 C46 17, 56 12, 75 4" stroke="url(#wfSparkGrad)" stroke-width="2.4" stroke-linecap="round" />
+                    <circle cx="75" cy="4" r="3" fill="#23d5ab" />
+                  </svg>
+                </div>
+                <p class="bento-desc">
+                  Scaled multi-geography Chat &amp; Email support systems on GraphQL, Kafka, and WebSockets.
+                </p>
+                <span class="bento-footer-link">View Wayfair roles ↓</span>
+              </a>
+
+              <!-- HP PageWide Compressed Image Engine -->
+              <a href="#company-hp-wipro" class="bento-card bento-card--hp" onclick="openCompanySection('company-hp-wipro')">
+                <div class="bento-visual-row">
+                  <div>
+                    <span class="bento-kicker bento-kicker--hp">HP PageWide · Industrial Print</span>
+                    <h3 class="bento-title bento-title--sm">Compressed-Domain Imaging Engine</h3>
+                  </div>
+                  <svg class="bento-visual-svg" width="56" height="28" viewBox="0 0 56 28" fill="none" aria-hidden="true">
+                    <rect x="2" y="4" width="22" height="4" rx="2" fill="#23a6d5" />
+                    <rect x="28" y="4" width="26" height="4" rx="2" fill="#23d5ab" opacity="0.72" />
+                    <rect x="2" y="12" width="32" height="4" rx="2" fill="#23a6d5" opacity="0.88" />
+                    <rect x="38" y="12" width="16" height="4" rx="2" fill="#ee7752" />
+                    <rect x="2" y="20" width="18" height="4" rx="2" fill="#23a6d5" opacity="0.62" />
+                    <rect x="24" y="20" width="30" height="4" rx="2" fill="#23d5ab" />
+                  </svg>
+                </div>
+                <p class="bento-desc">
+                  Engineered high-speed C/C++ image re-composition directly on compressed print streams.
+                </p>
+                <span class="bento-footer-link">View HP Inc / Wipro roles ↓</span>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Experience & Dual-Mode Resume -->
+        <section id="experience" class="section" aria-labelledby="experience-heading">
+          <div class="section-header">
+            <div>
+              <h2 id="experience-heading" class="section-title">Experience</h2>
+              <p class="section-subtitle">Organized by company — click any company to expand or collapse role details</p>
+            </div>
+          </div>
+
+          <!-- Interactive View: Grouped by Company with Logos & Accordion -->
+          <div id="resume-interactive" class="stack-list">
+            <!-- HubSpot Inc. (Expanded by Default) -->
+            <section id="company-hubspot" class="company-group company-group--hubspot is-open" data-company="hubspot">
+              <button
+                type="button"
+                class="company-header"
+                aria-expanded="true"
+                aria-controls="company-body-hubspot"
+                onclick="toggleCompany(this)"
+              >
+                <div class="company-identity">
+                  <div class="company-logo company-logo--hubspot" aria-hidden="true">
+                    <img src="images/hubspot-logo.svg" alt="" class="company-logo-img" />
+                  </div>
+                  <div class="company-meta">
+                    <div class="company-name-row">
+                      <h3 class="company-name">HubSpot Inc.</h3>
+                      <span class="company-role-count">3 roles</span>
+                    </div>
+                    <p class="company-teaser">Unified Query Platform, HubSQL &amp; Segmentation systems</p>
+                  </div>
+                </div>
+                <div class="company-right">
+                  <span class="period-pill">Aug 2023 — Present</span>
+                  <span class="company-toggle">
+                    <span class="toggle-label">Hide</span>
+                    <svg class="company-chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                      <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                </div>
+              </button>
+
+              <div id="company-body-hubspot" class="company-body">
+                <div class="company-body-inner">
+                  <div class="company-roles">
+                    <article class="role-entry">
+                      <div class="role-top">
+                        <div>
+                          <h4 class="role-title">Senior Software Engineer</h4>
+                          <p class="role-company">Unified Query Platform Team</p>
+                        </div>
+                        <span class="period-pill">Nov 2026 — Present</span>
+                      </div>
+                      <ul class="bullet-list">
+                        <li>Developing features for the Unified Query Platform team to allow scalable access to portal data for AI, analytics, and functional use cases.</li>
+                      </ul>
+                      <div class="tag-row">
+                        <span class="tag">Java</span>
+                        <span class="tag">Apache Doris</span>
+                        <span class="tag">Kafka</span>
+                        <span class="tag">SQS</span>
+                        <span class="tag">S3</span>
+                      </div>
+                    </article>
+
+                    <article class="role-entry">
+                      <div class="role-top">
+                        <div>
+                          <h4 class="role-title">Technical Lead</h4>
+                          <p class="role-company">Query API Backend Team</p>
+                        </div>
+                        <span class="period-pill">Nov 2025 — Nov 2026</span>
+                      </div>
+                      <ul class="bullet-list">
+                        <li>Technical leadership in the Query API Backend Team.</li>
+                        <li>Led the development and launch of HubSQL — a SQL-based query interface for HubSpot portal data.</li>
+                      </ul>
+                      <div class="tag-row">
+                        <span class="tag">Java</span>
+                        <span class="tag">MySQL</span>
+                        <span class="tag">Kafka</span>
+                        <span class="tag">SQS</span>
+                        <span class="tag">S3</span>
+                      </div>
+                    </article>
+
+                    <article class="role-entry">
+                      <div class="role-top">
+                        <div>
+                          <h4 class="role-title">Senior Software Engineer</h4>
+                          <p class="role-company">Segmentation Product Group</p>
+                        </div>
+                        <span class="period-pill">Aug 2023 — Oct 2025</span>
+                      </div>
+                      <ul class="bullet-list">
+                        <li>Implemented crucial features in HubSpot's segmentation product group, including Segment Audits and Segment Exclusions.</li>
+                        <li>Improved performance of customer-facing systems such as segment size calculation.</li>
+                      </ul>
+                      <div class="tag-row">
+                        <span class="tag">Java</span>
+                        <span class="tag">MySQL</span>
+                        <span class="tag">Kafka</span>
+                        <span class="tag">SQS</span>
+                        <span class="tag">S3</span>
+                      </div>
+                    </article>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Wayfair (Collapsed by Default) -->
+            <section id="company-wayfair" class="company-group company-group--wayfair" data-company="wayfair">
+              <button
+                type="button"
+                class="company-header"
+                aria-expanded="false"
+                aria-controls="company-body-wayfair"
+                onclick="toggleCompany(this)"
+              >
+                <div class="company-identity">
+                  <div class="company-logo company-logo--wayfair" aria-hidden="true">
+                    <img src="images/wayfair-logo.webp" alt="" class="company-logo-img company-logo-img--invert" />
+                  </div>
+                  <div class="company-meta">
+                    <div class="company-name-row">
+                      <h3 class="company-name">Wayfair</h3>
+                      <span class="company-role-count">2 roles</span>
+                    </div>
+                    <p class="company-teaser">Post-order virtual assistant scaled to 120k+ daily chats</p>
+                  </div>
+                </div>
+                <div class="company-right">
+                  <span class="period-pill">Feb 2020 — Aug 2023</span>
+                  <span class="company-toggle">
+                    <span class="toggle-label">Details</span>
+                    <svg class="company-chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                      <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                </div>
+              </button>
+
+              <div id="company-body-wayfair" class="company-body">
+                <div class="company-body-inner">
+                  <div class="company-roles">
+                    <article class="role-entry">
+                      <div class="role-top">
+                        <div>
+                          <h4 class="role-title">Senior Software Engineer (L4)</h4>
+                          <p class="role-company">Customer Service Virtual Assistant</p>
+                        </div>
+                        <span class="period-pill">Apr 2022 — Aug 2023</span>
+                      </div>
+                      <ul class="bullet-list">
+                        <li>Technical leadership in building Wayfair's post-order customer service chatbot (virtual assistant) for Chat and Email.</li>
+                        <li>Scaled virtual assistant chat systems across multiple geographies and customer service use cases, handling over 120k conversations a day and growing, using REST, GraphQL, Kafka Consumers, and WebSockets.</li>
+                      </ul>
+                      <div class="tag-row">
+                        <span class="tag">Java</span>
+                        <span class="tag">React</span>
+                        <span class="tag">Google BigQuery</span>
+                        <span class="tag">Aerospike</span>
+                        <span class="tag">GraphQL</span>
+                        <span class="tag">Kafka</span>
+                        <span class="tag">WebSockets</span>
+                      </div>
+                    </article>
+
+                    <article class="role-entry">
+                      <div class="role-top">
+                        <div>
+                          <h4 class="role-title">Senior Software Engineer (L3)</h4>
+                          <p class="role-company">Customer Service Virtual Assistant</p>
+                        </div>
+                        <span class="period-pill">Feb 2020 — Apr 2022</span>
+                      </div>
+                      <ul class="bullet-list">
+                        <li>Built chat-based virtual assistant solution for Wayfair customer support.</li>
+                        <li>Designed and built core aspects of the chatbot including session management and a UI type system for rich messages.</li>
+                      </ul>
+                      <div class="tag-row">
+                        <span class="tag">Java</span>
+                        <span class="tag">PHP</span>
+                        <span class="tag">GraphQL</span>
+                        <span class="tag">Aerospike</span>
+                        <span class="tag">Microsoft SQL Server</span>
+                      </div>
+                    </article>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- HP Inc / Wipro (Collapsed by Default, Dual Diagonal Split Logo) -->
+            <section id="company-hp-wipro" class="company-group company-group--hp" data-company="hp-wipro">
+              <button
+                type="button"
+                class="company-header"
+                aria-expanded="false"
+                aria-controls="company-body-hp-wipro"
+                onclick="toggleCompany(this)"
+              >
+                <div class="company-identity">
+                  <div class="company-logo company-logo--dual" aria-hidden="true">
+                    <img src="images/hp-logo.svg" alt="" class="dual-logo-hp" />
+                    <svg class="dual-logo-divider" viewBox="0 0 136 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <line x1="56" y1="54" x2="80" y2="10" stroke="rgba(255,255,255,0.3)" stroke-width="1.5" stroke-linecap="round" />
+                    </svg>
+                    <img src="images/wipro-logo.svg" alt="" class="dual-logo-wipro" />
+                  </div>
+                  <div class="company-meta">
+                    <div class="company-name-row">
+                      <h3 class="company-name">HP Inc / Wipro</h3>
+                      <span class="company-role-count">2 roles</span>
+                    </div>
+                    <p class="company-teaser">HP PageWide Industrial distributed image processing &amp; Windows print systems</p>
+                  </div>
+                </div>
+                <div class="company-right">
+                  <span class="period-pill">Jun 2010 — Feb 2020</span>
+                  <span class="company-toggle">
+                    <span class="toggle-label">Details</span>
+                    <svg class="company-chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                      <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                </div>
+              </button>
+
+              <div id="company-body-hp-wipro" class="company-body">
+                <div class="company-body-inner">
+                  <div class="company-roles">
+                    <article class="role-entry">
+                      <div class="role-top">
+                        <div>
+                          <h4 class="role-title">Senior Software Engineer</h4>
+                          <p class="role-company">Wipro Ltd (HP Inc)</p>
+                        </div>
+                        <span class="period-pill">Dec 2014 — Feb 2020</span>
+                      </div>
+                      <ul class="bullet-list">
+                        <li>Built scalable, high-volume distributed image processing systems for HP PageWide Industrial printing.</li>
+                        <li>Engineered an image re-composition engine operating directly on compressed images for speed.</li>
+                        <li>Led performance tuning of distributed image processing systems.</li>
+                        <li>Developed a data collection mechanism for Variable Data Printing to provide insights on system performance.</li>
+                      </ul>
+                      <div class="tag-row">
+                        <span class="tag">C/C++</span>
+                        <span class="tag">Groovy on Grails</span>
+                        <span class="tag">React JS</span>
+                        <span class="tag">Splunk</span>
+                      </div>
+                    </article>
+
+                    <article class="role-entry">
+                      <div class="role-top">
+                        <div>
+                          <h4 class="role-title">Software Engineer</h4>
+                          <p class="role-company">Wipro Ltd (HP Inc)</p>
+                        </div>
+                        <span class="period-pill">Jun 2010 — Dec 2014</span>
+                      </div>
+                      <ul class="bullet-list">
+                        <li>Worked on HP Universal Printer Driver (UPD) for Windows used by enterprise and home users.</li>
+                        <li>Developed Converged IO, a protocol-agnostic printer communication library.</li>
+                        <li>Resolved complex customer issues in print environments such as Citrix XenApp and Active Directory domains.</li>
+                        <li>Managed complete continuous integration and deployment for the engineering team.</li>
+                        <li>Designed and developed build and deployment strategies for the HP Cartridge authentication and rewards platform.</li>
+                      </ul>
+                      <div class="tag-row">
+                        <span class="tag">C++</span>
+                        <span class="tag">.NET</span>
+                        <span class="tag">Windows Driver Framework</span>
+                        <span class="tag">Jenkins</span>
+                        <span class="tag">Perl</span>
+                      </div>
+                    </article>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <!-- Technical Stack Section -->
+        <section id="skills" class="section" aria-labelledby="skills-heading">
+          <div class="section-header">
+            <div>
+              <h2 id="skills-heading" class="section-title">Technical Stack</h2>
+              <p class="section-subtitle">Languages, data platforms, and distributed systems tooling</p>
+            </div>
+          </div>
+
+          <div class="three-col-grid">
+            <div class="card">
+              <h3 class="skill-group-title">Languages</h3>
+              <div class="tag-row">
+                <span class="tag">Java</span>
+                <span class="tag">C / C++</span>
+                <span class="tag">Groovy</span>
+                <span class="tag">PHP</span>
+                <span class="tag">React</span>
+                <span class="tag">.NET</span>
+                <span class="tag">SQL</span>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3 class="skill-group-title">Data &amp; Streaming</h3>
+              <div class="tag-row">
+                <span class="tag">Kafka</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">Google BigQuery</span>
+                <span class="tag">Aerospike</span>
+                <span class="tag">SQL Server</span>
+                <span class="tag">SQS</span>
+                <span class="tag">S3</span>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3 class="skill-group-title">Architecture &amp; Systems</h3>
+              <div class="tag-row">
+                <span class="tag">Distributed Systems</span>
+                <span class="tag">Query Platforms</span>
+                <span class="tag">HubSQL</span>
+                <span class="tag">GraphQL &amp; REST</span>
+                <span class="tag">WebSockets</span>
+                <span class="tag">Splunk</span>
+                <span class="tag">CI/CD &amp; Jenkins</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section" aria-labelledby="education-heading">
+          <div class="section-header">
+            <div>
+              <h2 id="education-heading" class="section-title">Education</h2>
+              <p class="section-subtitle">Academic background in software engineering and computer technology</p>
+            </div>
+          </div>
+
+          <div class="two-col-grid">
+            <article class="card">
+              <div class="edu-period">Jan 2011 — Nov 2014</div>
+              <h3 class="edu-degree">Master of Science (Software Engineering)</h3>
+              <p class="edu-school">Birla Institute of Technology &amp; Science, India</p>
+            </article>
+
+            <article class="card">
+              <div class="edu-period">Jun 2007 — Mar 2010</div>
+              <h3 class="edu-degree">Bachelor of Science (Computer Technology)</h3>
+              <p class="edu-school">PSG College of Technology, India</p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <span>Mahesh Balakrishnan · maheshtech.com</span>
+        <div class="footer-links">
+          <a href="https://www.linkedin.com/in/mahesh-b-a8624a117/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    function setCompanyOpen(group, shouldOpen) {
+      if (!group) return;
+      group.classList.toggle('is-open', shouldOpen);
+      var triggerBtn = group.querySelector('.company-header');
+      if (triggerBtn) {
+        triggerBtn.setAttribute('aria-expanded', String(shouldOpen));
+        var label = triggerBtn.querySelector('.toggle-label');
+        if (label) {
+          label.textContent = shouldOpen ? 'Hide' : 'Details';
+        }
+      }
+    }
+
+    function toggleCompany(triggerBtn) {
+      var group = triggerBtn.closest('.company-group');
+      if (!group) return;
+      setCompanyOpen(group, !group.classList.contains('is-open'));
+    }
+
+    function openCompanySection(sectionId) {
+      var group = document.getElementById(sectionId);
+      if (group && group.classList.contains('company-group')) {
+        setCompanyOpen(group, true);
+      }
+    }
+
+    function syncHashCompany() {
+      var hashId = window.location.hash ? window.location.hash.slice(1) : '';
+      if (hashId) {
+        openCompanySection(hashId);
+      }
+    }
+
+    window.addEventListener('hashchange', syncHashCompany);
+    window.addEventListener('DOMContentLoaded', syncHashCompany);
+  </script>
 </body>
 </html>
