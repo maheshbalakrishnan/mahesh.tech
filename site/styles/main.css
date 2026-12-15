@@ -937,12 +937,50 @@ button:focus-visible {
 
 .footer-links {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 1.25rem;
+  gap: 0.75rem;
 }
 
 .footer-links a:hover {
   color: var(--text);
+}
+
+.footer-sep {
+  color: var(--border-hover);
+}
+
+.built-with-render {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--text-muted);
+  transition: color 160ms ease, opacity 160ms ease;
+}
+
+.render-logo-frame {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 20px;
+  overflow: hidden;
+  mix-blend-mode: screen;
+}
+
+.render-logo-img {
+  display: block;
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  object-position: center;
+  filter: invert(1);
+  opacity: 0.85;
+  transition: opacity 160ms ease;
+}
+
+.built-with-render:hover .render-logo-img {
+  opacity: 1;
 }
 
 /* Responsive */
