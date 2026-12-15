@@ -91,6 +91,38 @@ button:focus-visible {
   z-index: 0;
 }
 
+@keyframes wireframeDrift {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  100% {
+    transform: translate3d(-14px, 10px, 0) scale(1.03);
+  }
+}
+
+.hero-wireframe-bg {
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 700px;
+  overflow: hidden;
+  z-index: 0;
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.72) 56%, rgba(0, 0, 0, 0) 100%);
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.72) 56%, rgba(0, 0, 0, 0) 100%);
+}
+
+.hero-wireframe-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  opacity: 0.92;
+  animation: wireframeDrift 24s ease-in-out infinite alternate;
+}
+
 .container {
   position: relative;
   z-index: 1;
@@ -295,7 +327,9 @@ button:focus-visible {
   gap: 0.85rem;
   padding: 1.25rem 1.35rem;
   border-radius: var(--radius-lg);
-  background: var(--surface);
+  background: rgba(17, 17, 22, 0.86);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
   border: 1px solid var(--border);
   transition: transform 180ms ease, border-color 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
 }
@@ -999,6 +1033,7 @@ button:focus-visible {
 /* Respect reduced motion */
 @media (prefers-reduced-motion: reduce) {
   .ambient-glow,
+  .hero-wireframe-img,
   .photo-ring,
   .identity-bar {
     animation: none;
