@@ -238,6 +238,7 @@ button:focus-visible {
   height: 124px;
   border-radius: 9999px;
   object-fit: cover;
+  object-position: center 32%;
   border: 4px solid var(--bg);
 }
 
