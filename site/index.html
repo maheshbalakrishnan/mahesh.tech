@@ -59,7 +59,7 @@
   <div id="top" class="page-shell">
     <div class="ambient-glow" aria-hidden="true"></div>
     <div class="hero-wireframe-bg" aria-hidden="true">
-      <img src="images/hero-wireframe.svg" alt="" class="hero-wireframe-img" />
+      <canvas id="aurora-horizon-canvas" class="hero-wireframe-canvas"></canvas>
     </div>
 
     <div class="container">
@@ -664,6 +664,154 @@
 
     window.addEventListener('hashchange', syncHashCompany);
     window.addEventListener('DOMContentLoaded', syncHashCompany);
+
+    /* Animated Aurora Horizon Grid Background */
+    (function initAuroraHorizon() {
+      var canvas = document.getElementById('aurora-horizon-canvas');
+      if (!canvas || !canvas.getContext) return;
+      var ctx = canvas.getContext('2d');
+      var container = canvas.parentElement;
+      var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      var palette = [
+        [238, 119, 82],
+        [231, 60, 126],
+        [35, 166, 213],
+        [35, 213, 171]
+      ];
+
+      function sampleColor(phase) {
+        var p = ((phase % 1) + 1) % 1;
+        var scaled = p * palette.length;
+        var idx = Math.floor(scaled);
+        var frac = scaled - idx;
+        var c1 = palette[idx % palette.length];
+        var c2 = palette[(idx + 1) % palette.length];
+        return [
+          Math.round(c1[0] + (c2[0] - c1[0]) * frac),
+          Math.round(c1[1] + (c2[1] - c1[1]) * frac),
+          Math.round(c1[2] + (c2[2] - c1[2]) * frac)
+        ];
+      }
+
+      function rgba(c, a) {
+        return 'rgba(' + c[0] + ',' + c[1] + ',' + c[2] + ',' + Math.max(0, Math.min(1, a)).toFixed(3) + ')';
+      }
+
+      var width = 0;
+      var height = 0;
+      function resize() {
+        var rect = container.getBoundingClientRect();
+        var dpr = Math.min(window.devicePixelRatio || 1, 2);
+        width = rect.width;
+        height = rect.height;
+        canvas.width = Math.max(1, Math.floor(width * dpr));
+        canvas.height = Math.max(1, Math.floor(height * dpr));
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      var t = 0;
+      var speed = 0.72;
+      var inView = true;
+      var rafId = null;
+      var lastTs = 0;
+
+      function draw() {
+        ctx.clearRect(0, 0, width, height);
+        var horizonY = height * 0.11;
+        var bottomY = height * 0.96;
+        var cols = width < 640 ? 12 : 20;
+        var rows = 14;
+        var auroraX = (0.5 + Math.sin(t * 0.24) * 0.34) * width;
+        var auroraCol = sampleColor(t * 0.045);
+
+        /* Soft drifting aurora glow along the horizon */
+        var glow = ctx.createRadialGradient(auroraX, horizonY + 95, 12, auroraX, horizonY + 95, Math.max(width * 0.42, 260));
+        glow.addColorStop(0, rgba(auroraCol, 0.19));
+        glow.addColorStop(1, rgba(auroraCol, 0));
+        ctx.fillStyle = glow;
+        ctx.fillRect(0, 0, width, height);
+
+        /* Perspective receding vertical wireframe rays */
+        for (var i = -cols; i <= cols; i++) {
+          var topX = width * 0.5 + i * (width * 0.036);
+          var botX = width * 0.5 + i * (width * 0.13);
+          var distNorm = Math.abs(topX - auroraX) / (width * 0.55);
+          var boost = Math.max(0, 1 - distNorm);
+          var col = sampleColor(t * 0.045 + i * 0.015);
+
+          ctx.beginPath();
+          ctx.moveTo(topX, horizonY);
+          ctx.lineTo(botX, bottomY);
+          ctx.strokeStyle = rgba(col, 0.09 + boost * 0.32);
+          ctx.lineWidth = 0.85 + boost * 0.4;
+          ctx.stroke();
+        }
+
+        /* Slowly gliding horizontal depth lines */
+        var scrollOffset = (t * 0.1) % 1;
+        for (var r = 0; r < rows; r++) {
+          var frac = (r + scrollOffset) / rows;
+          var eased = Math.pow(frac, 2.15);
+          var y = horizonY + eased * (bottomY - horizonY);
+          var rowCol = sampleColor(t * 0.045 + frac * 0.35);
+          var alpha = Math.sin(frac * Math.PI) * 0.36;
+
+          ctx.beginPath();
+          ctx.moveTo(0, y);
+          ctx.lineTo(width, y);
+          ctx.strokeStyle = rgba(rowCol, alpha);
+          ctx.lineWidth = 0.85;
+          ctx.stroke();
+        }
+      }
+
+      function tick(ts) {
+        if (!inView || document.hidden) {
+          rafId = null;
+          lastTs = 0;
+          return;
+        }
+        if (!lastTs) lastTs = ts;
+        var dt = Math.min(0.05, (ts - lastTs) / 1000);
+        lastTs = ts;
+        t += dt * speed;
+        draw();
+        rafId = requestAnimationFrame(tick);
+      }
+
+      function start() {
+        if (reduceMotion) {
+          draw();
+          return;
+        }
+        if (!rafId && inView && !document.hidden) {
+          lastTs = 0;
+          rafId = requestAnimationFrame(tick);
+        }
+      }
+
+      window.addEventListener('resize', function () {
+        resize();
+        draw();
+      });
+
+      document.addEventListener('visibilitychange', function () {
+        if (!document.hidden) start();
+      });
+
+      if ('IntersectionObserver' in window) {
+        var obs = new IntersectionObserver(function (entries) {
+          inView = entries[0] ? entries[0].isIntersecting : true;
+          if (inView) start();
+        }, { threshold: 0 });
+        obs.observe(container);
+      }
+
+      resize();
+      draw();
+      start();
+    })();
   </script>
 </body>
 </html>
